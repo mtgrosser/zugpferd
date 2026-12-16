@@ -22,7 +22,7 @@ Gem::Specification.new do |spec|
   spec.files = Dir["lib/**/*.rb"] + Dir["lib/**/*.ps"] + Dir["vendor/zugferd/**/*"] + ["bin/setup-schemas"]
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "nokogiri", "~> 1.16"
+  spec.add_dependency "nokogiri", ">= 1.16"
   # No upper bound on purpose: lib/ only uses the BigDecimal constructor,
   # addition, zero? and to_s("F"), and ~> 3.1 forced applications back from
   # bigdecimal 4. See AlexZeitler/zugpferd#8
